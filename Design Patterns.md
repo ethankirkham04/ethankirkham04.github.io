@@ -1,7 +1,7 @@
 ---
 layout: essay
 type: essay
-title: "Every Lost Item Needs a Shelf: Design Patterns in Practice"
+title: "Patterns Worth Repeating"
 # All dates must be YYYY-MM-DD format!
 date: 2026-11-30
 published: true

@@ -11,7 +11,7 @@ labels:
   - Next.js
 ---
 
-<img width="500px" class="rounded float-start pe-4" src="../img/lost-and-found.png">
+<img class="img-fluid rounded mx-auto d-block mb-4" style="max-width: 600px;" src="../img/lost-and-found.png" alt="UH Mānoa Lost & Found browse page">
 
 ## A Desk Full of Water Bottles
 

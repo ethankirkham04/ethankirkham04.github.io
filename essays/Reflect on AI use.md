@@ -11,8 +11,6 @@ labels:
   - ICS 314
 ---
 
-<img class="img-fluid rounded mx-auto d-block mb-4" style="max-width: 600px;" src="../img/lost-and-found.png" alt="UH Mānoa Lost & Found browse page">
-
 ## I. Introduction
 
 When I started college, AI tools were just becoming something everyone used. Now it feels like almost every student has ChatGPT open in another tab while doing homework. In software engineering, this matters even more, because AI can write, explain, and fix code, which are the exact skills a class like ICS 314 is trying to teach. That makes AI both really helpful and kind of a problem, depending on how you use it. This semester, the two AI tools I used were **ChatGPT** and **Claude**. Looking back at my experience logs, I used ChatGPT for almost everything in the first half of the semester, from the TypeScript experiences to the HTML, CSS, and Bootstrap ones. Starting around the Island Snow React experience (E40), I switched to Claude, and I kept using it for the Next.js experiences, my essays, and the final project. In this essay, I want to be honest about how I actually used AI in ICS 314, what helped, what didn't, and what I think it did to my learning.
@@ -39,6 +37,9 @@ I used AI on most of my essays this semester. For my Coding Standards and UI Fra
 
 For our final project, **UH Mānoa Lost & Found**, I used Claude a lot. I was responsible for the Report Item page and the Item Details page, and I used AI to help build the pages, run git commands in the terminal, create branches, and merge main into my branch before making pull requests. A prompt I used was something like, *"Create the Report Item page at src/app/report/page.tsx with a Bootstrap form for item name, category, location, date, and description, and keep the page title 'Report a Lost or Found Item' because the tests check it."* I also gave Claude our team rules, like only editing my own page files and running `npm run lint` before pushing, so it wouldn't mess up anyone else's work. This saved a lot of time and helped me avoid git mistakes. The tradeoff is that I had to review everything carefully, because AI doesn't always know how the rest of the team's code fits together.
 
+<img class="img-fluid rounded mx-auto d-block my-3" style="max-width: 500px;" src="../img/lost-and-found.png" alt="UH Mānoa Lost & Found browse page">
+<p class="text-center text-muted"><em>Our final project, UH Mānoa Lost &amp; Found, which I built parts of with help from Claude.</em></p>
+
 ### 6. Learning a Concept / Tutorial
 
 AI was really helpful for learning new concepts, especially classes in TypeScript. In E13, I used ChatGPT to compare my code to the requirements and make sure I was using the Drink and Order classes correctly. In E14, the Inventory class was new to me, so I asked something like, *"Explain how an Inventory class and a Store class should work together so the ingredients go down when an order is made."* My first attempt took 33 minutes because I was still learning how it worked, but after I understood it, my third attempt took 20 minutes. Being able to ask follow-up questions helped me understand things faster than rereading the same material. The only problem is that AI sometimes explains things confidently even when they are slightly wrong, so I always tested the code myself in the TypeScript Playground.
@@ -49,4 +50,52 @@ I didn't answer many questions in class or on Discord, but when I did post, I so
 
 ### 8. Asking or Answering a Smart-Question
 
-For smart-questions, I used AI to help me phrase my questions so they followed the smart-question format, with a clear title, what I tried, and what error I got. A prompt might be, *"Turn this into a smart question: npm install keeps failing when I set up my
+For smart-questions, I used AI to help me phrase my questions so they followed the smart-question format, with a clear title, what I tried, and what error I got. A prompt might be, *"Turn this into a smart question: npm install keeps failing when I set up my TypeScript project and I don't know why."* A lot of the time, while AI was helping me write the question, it also answered it, so I never had to post it. That is helpful, but it also means I asked fewer questions to real people.
+
+### 9. Coding Example
+
+I used AI often to get coding examples. Instead of searching through documentation, I would ask something like, *"Give me a simple example of using reduce in TypeScript to add up an array of numbers,"* which is what I ended up using for the functional version in my Sum of Numbers experience (E26). For the browser history experiences (E30 to E32), I asked for examples like, *"Show me how to make a three-column layout with a navigation bar using just HTML and CSS."* Short examples like these were one of the most useful ways I used AI, because I could see the idea quickly and then change it for my own code.
+
+### 10. Explaining Code
+
+When I didn't understand code, I would paste it into AI and ask, *"Explain what this code does line by line."* One example was my functional Zip List solution in E27. My first attempt was a DNF because I had trouble understanding how to alternate the values from the two lists, and the `reduce` version with the spread operator (`[...result, item, list2[index]]`) was confusing to me at first, so I asked ChatGPT to explain how the result array was built on each step. This also happened a lot with the Next.js template code in E46 and E48, where I asked Claude to explain what each folder and file was for, and later with the Prisma code in the final project.
+
+### 11. Writing Code
+
+I used AI a lot for writing code. Early on, I used ChatGPT to help write the TypeScript functions for Sum of Numbers and Zip List. Later, I used Claude for the React experiences. In E40, I used Claude to convert my old Island Snow HTML into React-Bootstrap components, with a prompt like, *"Convert this Island Snow HTML and CSS into React-Bootstrap components for a Next.js page."* That task took me only 5 minutes even though I estimated 20. In E46, I used Claude to split my components into separate files and clean up `layout.tsx`. This made me much faster, but I also noticed that if I let AI write too much, I didn't fully understand my own code. The best results came when I wrote part of the code first, like the loop version of Zip List, and used AI to help with the parts I didn't know yet.
+
+### 12. Documenting Code
+
+I used AI a little for documentation, mainly for comments and README text. For example, *"Write a short comment explaining what this function does,"* which is where comments like "Combines two lists using Array functions" in my code came from, or *"Help me write the README section describing how to run the project locally."* This was useful because documentation is something I usually skip, and AI made it quick to do. I still had to make sure the comments were actually correct and not just generic.
+
+### 13. Quality Assurance
+
+AI was really helpful for fixing setup problems, ESLint errors, and bugs. In E26, my first attempt was a DNF because I had trouble setting up Node.js, npm, and the project files. I used ChatGPT to troubleshoot the installation, explain Git and GitHub errors, and understand the ESLint errors, with prompts like, *"npx eslint sumofnumbers.ts is giving me this error, what does it mean and how do I fix it?"* I verified the fixes by running `npx tsc`, checking the browser console, and running ESLint again before pushing to GitHub. In E30, I used ChatGPT to find duplicate HTML code in my browser history page that was breaking the layout. Most of the time AI found the problem quickly, and it was good at explaining why each ESLint rule existed instead of just making the warning go away.
+
+### 14. Other Uses in ICS 314
+
+I also used AI for project setup, which was one of the most time-consuming parts of the class. In E40, I used Claude to walk me through `create-next-app`, and when I forgot to push Task 1, it helped me fix my `.gitignore` and recommit. I used it again to set up the Next.js template and database in E46 and for the template, Bowfolios, and Digits experiences (E48 to E49). Outside of coding, I used Claude to help with my professional portfolio, like fixing the YAML front matter so my essays showed up on the Essays page, cropping screenshots, and fixing image formatting. I also used it to help me understand assignment instructions before submitting.
+
+## III. Impact on Learning and Understanding
+
+Overall, I think AI had both a positive and negative impact on my learning. On the positive side, it helped me get past setup problems and confusing concepts that might have made me give up. My logs show that my attempt times almost always went down, like E14 going from 33 minutes to 20, and E18 going from 18 to 11. I think part of that is because AI helped me understand what I was doing wrong after the first attempt. On the negative side, I noticed that the things I relied on AI for the most were the things I remembered the least. For example, I understand the loop versions of Sum of Numbers and Zip List much better than the functional versions, because I wrote the loops myself. I think AI helped my problem-solving most when I used it to explain things and least when I used it to just give me answers.
+
+## IV. Practical Applications
+
+Outside of ICS 314, I use AI in my other classes and projects. In my operating systems class, I used AI to help me understand the Pintos labs and set up VS Code over SSH to my Ubuntu virtual machine, which saved me a lot of time on setup. My senior design project is actually about AI security, where I work on benchmarking local language models with AgentDojo, specifically on prompt injection attacks against AI agents. This made me think more carefully about how much I trust AI tools, because I have seen how they can be tricked into doing things they shouldn't. In real-world software engineering, I think AI is very effective for speeding up repetitive work, setup, explaining unfamiliar code, and debugging, but it still needs a person who understands the system to check its work.
+
+## V. Challenges and Opportunities
+
+One of the biggest challenges I had with AI was knowing when its answers were wrong. Sometimes it would give me code that used an older version of a library or suggest a fix that broke something else. Another challenge was that AI doesn't know the full context of a team project, so it could suggest changes to files my teammates were working on. I also struggled with balancing speed and learning, since it was tempting to let AI do everything when I was busy with other classes. As for opportunities, I think tracking "AI Prompt/Verification Time" in our experience logs was actually a good idea, because it made me notice how much I was relying on AI. I think software engineering classes could go further by teaching how to write good prompts, how to review AI-generated code, and how to tell when an answer doesn't make sense.
+
+## VI. Comparative Analysis
+
+Traditional teaching, like readings, lectures, and practicing problems by hand, is slower, but I think it helps with knowledge retention. When I struggled through a problem myself, I remembered it much longer. AI-enhanced learning is faster and more engaging, because I could get help right away instead of waiting for office hours or a Discord reply. For practical skills, I think AI helped me build more working projects than I would have built otherwise, especially with setup-heavy experiences like the Next.js ones, but traditional practice helped me actually understand them. I think the best approach is a mix of both, where students learn the basics without AI and then use it to speed up work they already understand.
+
+## VII. Future Considerations
+
+I think AI will become a normal part of software engineering education, the same way IDEs and tools like ESLint are now. In the future, AI tools will probably understand entire projects instead of just one file, which would make them even more useful for team projects. The challenge will be making sure students still learn the fundamentals and don't become developers who can only work with AI. I think classes will need to change how they test students, maybe focusing more on explaining and reviewing code instead of only writing it. Courses could also teach AI security, since AI agents that can run commands and edit files can be risky if they are not used carefully.
+
+## VIII. Conclusion
+
+Looking back at this semester, AI was a big part of how I worked in ICS 314. It helped me finish experiences, get through difficult setup, understand confusing code, fix ESLint errors, write essays, and build my part of our final project. At the same time, I learned that using AI too much can make it feel like you understand something when you really don't. For future courses, I would recommend allowing AI but teaching students how to use it responsibly, such as continuing to have students log their AI time, requiring them to explain AI-generated code, encouraging AI for practice and explanations instead of graded work, and having assignments where students first try problems on their own. I think AI is a tool that can make students much better software engineers, but only if they still put in the effort to understand what it gives them.

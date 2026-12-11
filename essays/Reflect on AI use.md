@@ -51,7 +51,7 @@ A prompt I used was something like, "Create the Report Item page at src/app/repo
 
 I also gave Claude our team rules, like only editing my own page files and running `npm run lint` before pushing, so it wouldn't mess up anyone else's work. This saved a lot of time and helped me avoid Git mistakes. The tradeoff is that I had to review everything carefully, because AI doesn't always know how the rest of the team's code fits together.
 
-<!-- Insert your existing UH Mānoa Lost & Found screenshot here. -->
+<img class="img-fluid rounded mx-auto d-block my-3" style="max-width: 500px;" src="../img/lost-and-found.png" alt="UH Mānoa Lost & Found browse page">
 
 *Our final project, UH Mānoa Lost & Found, which I built parts of with help from Claude.*
 

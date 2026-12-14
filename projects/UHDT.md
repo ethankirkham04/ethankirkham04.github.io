@@ -7,7 +7,7 @@ date: 2025-01-13
 published: true
 labels:
   - Junior Design Project
-  - Drone Teachnology
+  - Drone Technology
   - Hardware Engineering
 summary: "Worked on the UAV Hardware team to help design, analyze, assemble, and test an autonomous drone for the 2025 Game of Drones Competition."
 ---

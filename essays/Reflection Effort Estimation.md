@@ -1,29 +1,66 @@
 ---
 layout: essay
 type: essay
-title: "What I Learned From Not Tracking My Time"
+title: "Learning to Estimate My Time"
 date: 2026-12-13
 published: true
 labels:
   - Software Engineering
   - Effort Estimation
   - Project Management
+  - Teamwork
 ---
 
-## I. Introduction
+Throughout our final project, UH Mānoa Lost & Found, I learned that estimating how long something will take is harder than I originally thought. When I first started working on the project, I mainly thought about how long it would take me to write the code. What I didn't really consider was how much time would go into testing, debugging, documenting, and making sure my work fit in with the rest of the team's code.
 
-At the start of our final project, UH Mānoa Lost & Found, we were asked to estimate how long each issue would take and then track how long it actually took, both for coding and non-coding work. It sounded simple enough, and I figured I would just fill in the numbers at the end. That turned out to be the biggest mistake I made with effort estimation this semester, and most of this essay is about why.
+## Making My Estimates
 
-My issues across the three milestones were the Report Item page (#7) and Item Details page (#8) in M1, loading the Item Details page from the database (#22) and the User Guide (#23) in M2, and saving uploaded photos (#50), the Developer Guide (#55), and the M3 home page update (#56) in M3. I also worked with the whole team on adding realistic items with photos (#53) and getting community feedback (#54).
+When making my estimates, I mainly relied on my experience from previous assignments in ICS 314. Since I was responsible for building the Report Item page and the Item Details page, I based my estimates on how comfortable I was with React, Bootstrap, and Next.js.
 
-## II. Making My Estimates
+For M1, I estimated one hour to build the Report Item page and two hours to build the Item Details page. The actual effort ended up being two hours and three hours, respectively, when including non-coding effort.
 
-Honestly, I did not write down estimates for my issues when they were added to the project board. When I picked up an issue, I had a rough idea in my head, something like "this page should take an hour or two," but I never recorded it anywhere. When it came time to fill out our effort spreadsheet, the instructions said that if no estimate was recorded, we should leave it blank, so that is what I did.
+For M2, I estimated one hour to make the Item Details page load from the database and another hour to add screenshots to our User Guide. Both tasks ended up taking two hours each.
 
-Looking back, the rough guesses I had in my head were mostly based on the experiences from earlier in ICS 314. For example, the Report Item page was mostly a Bootstrap form, and I had already done a lot of Bootstrap and React work in experiences like Island Snow (E40) and the Next.js ones, so I assumed it would be quick. I did not use any historical data, and I did not break the issues into smaller steps before guessing.
+Looking back, I think my estimates were reasonable for the coding portion of each task, but I didn't account enough for everything else that went into completing them.
 
-## III. Tracking Actual Effort
+## Was Estimating Helpful?
 
-I also did not track my actual effort while I was working. I did not use a timer, WakaTime, or Toggl, and I did not leave start and stop comments on my issues. The only record I really have is my GitHub history and my Claude conversations, since I used Claude to help build most of my pages and run my Git commands.
+Across the nine issues I worked on, my estimated effort was 14 hours, while my actual effort was 23 hours. This was about 64% more than what I originally estimated.
 
-When I went back to try to reconstruct
+What I found interesting was that my total coding effort was exactly 14 hours, which matched my original estimate. The additional nine hours came from non-coding effort.
+
+One example was saving photos uploaded through the Report Item page. I originally estimated two hours, but the total effort ended up being three hours. This showed me that getting the code written is only part of completing an issue.
+
+Even though my estimates were off, I think having them was useful because it gave me an idea of how much time I needed to set aside while balancing my other classes.
+
+## Tracking Actual Effort
+
+Tracking my actual effort helped me realize how much time software development takes outside of coding. Things like testing, reviewing changes, creating pull requests, and communicating with teammates all take time.
+
+For M3, some of my responsibilities included adding realistic items with photos, gathering community feedback, writing the Developer Guide, and updating our project home page.
+
+These tasks also made me realize that software engineering is more than just building a working website. Documentation and feedback are important because they help other people understand and use what we built.
+
+## Teamwork and Effort Tracking
+
+Our team used a GitHub project board and an effort spreadsheet to keep track of our issues, estimated hours, and actual hours. This helped us stay organized and see what everyone was responsible for.
+
+I also used Claude throughout the project to help me write code, troubleshoot problems, and work with Git. Although AI helped me save time, I still had to review the code and make sure my changes didn't interfere with what my teammates were working on.
+
+I think separating coding and non-coding effort was especially helpful because it gave me a better understanding of where my time was actually going.
+
+## What I Would Change
+
+For future projects, I would start by including testing, debugging, and documentation in my original estimates instead of mainly focusing on coding.
+
+I would also try to record my hours immediately after finishing a task so that my recorded effort is more accurate. Having previous effort records would also give me something to reference when estimating similar tasks in the future.
+
+I don't think my estimates need to be perfect, but I think they will become more accurate as I gain more experience working on larger projects.
+
+## Use of AI
+
+I used ChatGPT to help organize this essay, calculate my effort statistics, and improve grammar while maintaining my writing style.
+
+## Conclusion
+
+Overall, this project taught me that effort estimation is more than just figuring out how long it takes to write code. Even though my coding hours matched my estimates, I underestimated how much time went into everything else. I think tracking both estimated and actual effort was useful because it helped me understand where my time was being spent and what I could do differently. This is something I can apply to future software engineering projects.

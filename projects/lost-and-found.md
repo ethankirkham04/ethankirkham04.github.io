@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/lost-and-found.png
+image: img/lost-and-found-square.png
 title: "UH Mānoa Lost & Found"
 date: 2026-12-12
 published: true
